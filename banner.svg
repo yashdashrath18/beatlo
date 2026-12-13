@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E9E2FF"/><stop offset="1" stop-color="#C3B2EC"/>
+    </linearGradient>
+    <linearGradient id="disc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF9A3D"/><stop offset="0.55" stop-color="#FF5A1A"/><stop offset="1" stop-color="#E01E1E"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="3" fill="#FFFFFF" opacity="0.45"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <rect width="1280" height="640" fill="url(#dots)"/>
+  <!-- glossy 3D blocks -->
+  <g opacity="0.9">
+    <rect x="880" y="70" width="150" height="150" rx="34" fill="#6C3CE9" transform="rotate(12 955 145)"/>
+    <rect x="880" y="70" width="150" height="70" rx="34" fill="url(#gloss)" transform="rotate(12 955 145)"/>
+    <rect x="1040" y="380" width="120" height="120" rx="28" fill="#7440E8" transform="rotate(-10 1100 440)"/>
+    <rect x="1040" y="380" width="120" height="54" rx="28" fill="url(#gloss)" transform="rotate(-10 1100 440)"/>
+    <circle cx="820" cy="500" r="46" fill="#FFD6E8"/>
+    <circle cx="806" cy="484" r="16" fill="#FFFFFF" opacity="0.8"/>
+  </g>
+  <!-- phone-ish player card -->
+  <g>
+    <rect x="800" y="120" width="300" height="430" rx="44" fill="#0B0B0D"/>
+    <rect x="822" y="142" width="256" height="256" rx="30" fill="url(#disc)"/>
+    <polygon points="960,170 900,300 940,300 918,378 1010,262 966,262" fill="#FFFFFF" opacity="0.92"/>
+    <rect x="822" y="414" width="256" height="112" rx="28" fill="#1C1C1F"/>
+    <rect x="846" y="442" width="150" height="14" rx="7" fill="#FFFFFF"/>
+    <rect x="846" y="468" width="96" height="11" rx="6" fill="#A7A7AD"/>
+    <rect x="846" y="498" width="208" height="6" rx="3" fill="#3A3A40"/>
+    <rect x="846" y="498" width="128" height="6" rx="3" fill="#FF7A1A"/>
+    <circle cx="974" cy="501" r="9" fill="#FF7A1A"/>
+  </g>
+  <text x="90" y="190" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#6C3CE9" letter-spacing="4">OFFLINE · ON-DEVICE · NO STREAMING</text>
+  <text x="86" y="285" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="800" fill="#1B1430">Beatlo</text>
+  <text x="86" y="385" font-family="Arial, Helvetica, sans-serif" font-size="92" font-weight="800" fill="#1B1430">Music Player</text>
+  <text x="90" y="445" font-family="Arial, Helvetica, sans-serif" font-size="30" fill="#463A6B">Plays the music already on your phone.</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700">
+    <rect x="90" y="485" width="210" height="52" rx="26" fill="#6C3CE9"/>
+    <text x="122" y="519" fill="#FFFFFF">Version 1</text>
+    <rect x="318" y="485" width="300" height="52" rx="26" fill="#FFFFFF"/>
+    <text x="348" y="519" fill="#463A6B">Offline · Version 1</text>
+  </g>
+</svg>
